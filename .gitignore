@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Large / generated files (not for GitHub)
+results/
+results_*/
+predictions/
+train_log/
+*.pkl
+
+# Hyperspectral data (hundreds of MB per scan)
+*.dat
+*.raw
+*.hdr
+datasets/
+test samples/
